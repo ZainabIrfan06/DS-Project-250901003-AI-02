@@ -1,0 +1,8 @@
+*.exe
+*.o
+auction
+__pycache__/
+data/*.csv
+!data/sample.csv
+generate
+generate
